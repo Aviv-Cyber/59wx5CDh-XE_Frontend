@@ -1,2 +1,6 @@
-# 59wx5CDh-XE_Frontend
-AutoGit Public Frontend (59wx5CDh-XE)
+# {{APP_NAME}}
+
+- **Application Name:** {{APP_NAME}}
+- **Frontend Repository:** `{{FRONTEND_REPO}}`
+- **Live Pages URL:** [{{LIVE_URL}}]({{LIVE_URL}})
+- **Architecture:** VaultDB (AES-GCM Encrypted Endpoint + Cloudflare Worker Proxy)
